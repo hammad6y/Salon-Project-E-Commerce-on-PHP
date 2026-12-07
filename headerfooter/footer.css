@@ -1,0 +1,271 @@
+
+/* ==========================
+   GENERAL CSS
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* ==========================
+   MAIN FOOTER
+========================== */
+
+.main-footer {
+    width: 100%;
+    background-color: #232524;
+    color: #f8dcdb;
+    padding-top: 65px;
+}
+
+
+/* FOOTER CONTAINER */
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
+    gap: 40px;
+
+    padding-bottom: 50px;
+}
+
+
+/* ==========================
+   LOGO
+========================== */
+
+.footer-logo img {
+    width: 150px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 18px;
+
+    transition: 0.3s ease;
+}
+
+.footer-logo img:hover {
+    transform: scale(1.04);
+}
+
+
+/* DESCRIPTION */
+
+.footer-box p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #f8dcdb;
+    margin-bottom: 18px;
+}
+
+
+/* ==========================
+   FOOTER HEADINGS
+========================== */
+
+.footer-box h3 {
+    color: #facac8;
+    font-size: 17px;
+    font-weight: 600;
+
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+
+    position: relative;
+}
+
+.footer-box h3::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 40px;
+    height: 2px;
+
+    background-color: #c5968e;
+}
+
+
+/* ==========================
+   QUICK LINKS
+========================== */
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 13px;
+}
+
+.footer-box ul li a {
+    color: #f8dcdb;
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: 0.3s ease;
+}
+
+.footer-box ul li a:hover {
+    color: #c5968e;
+    padding-left: 5px;
+}
+
+
+/* ==========================
+   CONTACT DETAILS
+========================== */
+
+.footer-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    color: #f8dcdb;
+    font-size: 13px;
+}
+
+.footer-contact li i {
+    color: #c5968e;
+    margin-top: 4px;
+}
+
+
+/* ==========================
+   SOCIAL ICONS
+========================== */
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-social a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #f8dcdb;
+    color: #232524;
+
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+    background-color: #c5968e;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+
+/* ==========================
+   FOOTER BUTTON
+========================== */
+
+.footer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 11px 20px;
+
+    background-color: #c5968e;
+    color: #232524;
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.footer-btn:hover {
+    background-color: #facac8;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================
+   FOOTER BOTTOM
+========================== */
+
+.footer-bottom {
+    width: 100%;
+
+    border-top: 1px solid rgba(248, 220, 219, 0.2);
+
+    padding: 18px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #f8dcdb;
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-bottom i {
+    color: #facac8;
+}
+
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .main-footer {
+        padding-top: 45px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+
+}
